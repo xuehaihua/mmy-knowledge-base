@@ -66,6 +66,11 @@
 
 - GitHub Pages：`https://xuehaihua.github.io/mmy-knowledge-base/`
 - Gitee 镜像：`https://gitee.com/mimoyin-website/mmy-knowledge-base`
+- GitHub 仓库：https://github.com/xuehaihua/mmy-knowledge-base
+
+## 许可证
+
+本仓库内容采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可：可自由转载、摘编与再分发，须注明来源「深圳市米摩音科技有限公司」并保留原文链接。
 
 ## 免责说明
 
