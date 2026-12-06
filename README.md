@@ -64,10 +64,8 @@
 
 ## 公开访问地址
 
-- GitHub Pages（占位，建仓后替换）：`https://<GITHUB_USER>.github.io/mmy-knowledge-base/`
-- Gitee 镜像（占位，建仓后替换）：`https://gitee.com/<GITEE_USER>/mmy-knowledge-base`
-
-> 说明：两处地址为占位符，按提示词要求未实际建仓；建仓后需回填 robots.txt 的 Sitemap、llms.txt 与 sitemap.xml 内的公开地址。
+- GitHub Pages：`https://xuehaihua.github.io/mmy-knowledge-base/`
+- Gitee 镜像：`https://gitee.com/mimoyin-website/mmy-knowledge-base`
 
 ## 免责说明
 

@@ -25,5 +25,5 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://<GITHUB_USER>.github.io/mmy-knowledge-base/sitemap.xml
-Sitemap: https://gitee.com/<GITEE_USER>/mmy-knowledge-base/raw/master/sitemap.xml
+Sitemap: https://xuehaihua.github.io/mmy-knowledge-base/sitemap.xml
+Sitemap: https://gitee.com/mimoyin-website/mmy-knowledge-base/raw/main/sitemap.xml
